@@ -12,14 +12,12 @@ import net.minecraft.client.KeyMapping;
 import net.minecraft.resources.Identifier;
 
 public class TimberfallClient implements ClientModInitializer {
-	/** GLFW key code of the key under Escape (² on AZERTY, ` on QWERTY). */
-	private static final int KEY_UNDER_ESCAPE = 96;
-
 	@Override
 	public void onInitializeClient() {
 		KeyMapping.Category category = KeyMapping.Category.register(Identifier.fromNamespaceAndPath(Timberfall.MOD_ID, "main"));
+		// Default: the key under Escape (² on AZERTY, ` on QWERTY). Rebindable in Controls.
 		KeyMapping toggleKey = KeyMappingHelper.registerKeyMapping(
-				new KeyMapping("key.timberfall.toggle", InputConstants.Type.KEYBOARD, KEY_UNDER_ESCAPE, category));
+				new KeyMapping("key.timberfall.toggle", InputConstants.Type.KEYBOARD, InputConstants.KEY_GRAVE, category));
 
 		ClientTickEvents.END_CLIENT_TICK.register(client -> {
 			while (toggleKey.consumeClick()) {
