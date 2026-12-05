@@ -15,7 +15,7 @@ loom {
 	splitEnvironmentSourceSets()
 
 	mods {
-		"modid" {
+		"timberfall" {
 			sourceSet sourceSets.main
 			sourceSet sourceSets.client
 		}

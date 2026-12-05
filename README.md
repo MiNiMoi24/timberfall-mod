@@ -1,9 +1,10 @@
-# Example Mod
+# Timberfall
 
-## Setup
+Fabric mod for Minecraft Java 26.3: break one log with an axe and the whole tree falls.
 
-For setup instructions, please see the [Fabric Documentation page](https://docs.fabricmc.net/develop/getting-started/creating-a-project#setting-up) related to the IDE that you are using.
+- Press **²** (the key under Escape, rebindable in Controls) to turn tree felling on or off.
+- Sneak to chop a single log.
+- Only natural trees (with natural leaves) fall, so log builds are safe.
+- Each felled log uses 1 axe durability.
 
-## License
-
-This template is available under the CC0 license. Feel free to learn from it and incorporate it in your own projects.
+Requires Fabric Loader and Fabric API.
